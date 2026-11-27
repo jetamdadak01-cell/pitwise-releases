@@ -1,4 +1,4 @@
 {
-    "version":  "2.29.100",
-    "notes":  "BETA 2.29.100: pre-race fuel question uses the race length from the game (no more \"you have 0 litres\"), \"1.5 hour race\" = 90 min, push-to-talk buttons that only send a short tap now work. Fixes: no false \"box, out of fuel\" mid-lap, \"set fuel for a 2 hour race\" no longer sets 2 litres, iRacing \"car closing fast\" quiet in braking zones, voice no longer silent for minutes when the internet drops, script-only updates really start the new version, beta/stable switch rollback, license server errors reported correctly, 3D replay time bar. Passed automated tests and demo runs, NOT yet tested in a real game."
+    "version":  "2.29.101",
+    "notes":  "BETA 2.29.101: reworked race engineer. Tyre questions use live data (no more \"you are in the pits\"), real tyre pressures and AC tyre wear, fixed \"-2 laps left\" tyre estimate. Understeer measured in every corner and used in setup advice. Much less repetition, no lap report after out or pit laps, \"silence radio\" and \"talk more / talk less\" work in your own words, more corners found on tracks like Jeddah. New: PitWise quietly keeps a short setup log per car and track after each session (used by later builds). Tested by a tester at Jeddah in Assetto Corsa on earlier builds; this exact build is not yet tested in a real game."
 }
